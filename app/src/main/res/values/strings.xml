@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carteira</string>
+    <string name="home_subtitulo">Compra e venda de moedas</string>
+    <string name="saldo_label">Saldo em reais</string>
+    <string name="secao_acoes">Movimentar carteira</string>
+    <string name="acao_depositar">Depositar R$</string>
+    <string name="acao_depositar_desc">Adicionar reais à sua carteira virtual</string>
+    <string name="acao_listar">Listar recursos</string>
+    <string name="acao_listar_desc">Ver o nome e o saldo de cada moeda</string>
+    <string name="acao_converter">Converter recursos</string>
+    <string name="acao_converter_desc">Comprar e vender pela cotação em tempo real</string>
+    <string name="rodape_api">Cotações da Awesome API</string>
+
+    <string name="titulo_deposito">Depositar</string>
+    <string name="deposito_intro">Informe o valor em reais que deseja adicionar ao saldo da carteira.</string>
+    <string name="saldo_atual">Saldo atual</string>
+    <string name="hint_deposito">Valor do depósito</string>
+    <string name="btn_depositar">Confirmar depósito</string>
+    <string name="deposito_ok">Depósito de %1$s realizado. O saldo foi salvo neste aparelho.</string>
+
+    <string name="titulo_listar">Meus recursos</string>
+    <string name="listar_intro">Cada moeda da carteira e o valor que você possui nela.</string>
+
+    <string name="titulo_converter">Converter</string>
+    <string name="label_origem">Moeda de origem</string>
+    <string name="label_destino">Moeda de destino</string>
+    <string name="hint_valor">Valor a converter</string>
+    <string name="btn_converter">Converter</string>
+    <string name="consultando">Consultando cotação em tempo real...</string>
+    <string name="saldo_disponivel">Disponível em %1$s: %2$s</string>
+    <string name="erro_mesma_moeda">Escolha uma moeda de destino diferente da origem.</string>
+    <string name="erro_valor_invalido">Informe um valor numérico maior que zero.</string>
+    <string name="erro_saldo">Saldo insuficiente em %1$s. Disponível: %2$s</string>
+    <string name="erro_cotacao">Não foi possível obter a cotação. Verifique sua conexão e tente de novo.</string>
+    <string name="erro_salvar">Não foi possível salvar os valores neste aparelho.</string>
+    <string name="resultado_titulo">Valor convertido</string>
+    <string name="resultado_via_brl">Conversão calculada pelas cotações em real (BRL), porque a Awesome API não publica esse par direto.</string>
+</resources>
